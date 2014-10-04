@@ -78,3 +78,6 @@ And reboot, or start your server and Tadaa !
 ***
 I want to apologise for my english, and thank you again for downloading the loader.  
 Don't hesitate to Star this project, or donate, or send me your server address to see what have you done with the loader ;)  
+
+***
+Next Page : [Configure the plugins](https://github.com/Multigaming-community/GoulpLoader/wiki/Configure-the-plugins)
