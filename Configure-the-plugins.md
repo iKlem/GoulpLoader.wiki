@@ -1,5 +1,8 @@
 # Configuring the plugins
 
+### EDIT :
+You need to be on a web server for the configuration takes changes.
+
 ***
 You're here because you have the newest version of the loader with the new plugins : Slideshow and Music Player.  
 I have added them in this loader and they are by default "not activated". So this part will teach you how to active and configure them. Let's Go !  
