@@ -1,16 +1,15 @@
 # Configuring the plugins
 
-### EDIT :
-You need to be on a web server for the configuration takes changes.
+**You must be on a web server for the configuration changes to take place.**
 
 ***
-You're here because you have the newest version of the loader with the new plugins : Slideshow and Music Player.  
-I have added them in this loader and they are by default "not activated". So this part will teach you how to active and configure them. Let's Go !  
+You're here because the new version of the loader comes with two plugins: Slideshow and Music Player.
+I have added them into this loader, but by default they are not activated. This page will teach you how to activate and configure them. Let's go!
 
 ***
 ## The Slideshow plugin
-This plugin use the [ResponsiveSlides](http://responsiveslides.com/), and i have made it easy to use.
-### Default Slideshow part
+This plugin utilizes the [ResponsiveSlides.js plugin](http://responsiveslides.com/), and I have made it easy to use.
+### Default Slideshow config
 ``` json
 "slideshow" : {
       "active" : false,
@@ -25,13 +24,13 @@ This plugin use the [ResponsiveSlides](http://responsiveslides.com/), and i have
     }
 ```
 ### Options
-* `"active" : false` | Set it to `true` to enable it
-* `"speed" : 1000` | The slideshow use a fadeout between images. Change the fadeout speed in milliseconds
-* `"time" : 5000` | Time between two images, in milliseconds
-* `"random" : false` | The order of your images will be randomised
-* `"image" : []` | All your images have to be added here.
+* `"active" : false` | Set this to `true` to enable the plugin.
+* `"speed" : 1000` | The slideshow uses a fade-out effect between images. This changes the speed of the effect in milliseconds.
+* `"time" : 5000` | Time between each image switch in milliseconds.
+* `"random" : false` | The order of your images will be shuffled.
+* `"image" : []` | All your images should to be added here in the format you can see above.
 
-Exemple : 
+Example : 
 ``` json
 "slideshow" : {
       "active" : true,
@@ -45,38 +44,38 @@ Exemple :
       ]
     }
 ```
->  __Note__ : You can use the "img" folder to add your images.
-And your slideshow is ready to work :)
+>  __Note__ : It is optional to use the "img" folder to add your images.
+Now your slideshow is ready to work :)
 
 ***
 ## The Music Player
-This plugin will play your music when your loader is showed.
+This plugin will play your music when your loader is shown.
 ### Default Music Plugin part
 ``` json
 "music" : {
   "active" : false,
-  "file" : "songByDefault.wav",
+  "file" : "example.wav",
   "volume" : 0.1,
-  "title" : "A song by default with no voice"
+  "title" : "Example Song"
 }
 ```
 ### Options
-* `"active" : false` | Set it to `true` to activate it
-* `"file" : "songByDefault.wav"`| This is the audio file to play. Place it in you loader folder, or add a new folder and call it here
-* `"volume" : 0.1` | This is the volume of the player. You can't use the player when the screen is up on Gmod. So the  volume is at the lowest value. You can change it between 0.1 and 1.
-* `"title" : "A song by default with no voice"` | This is the title you want to show to yours players. Leave it to blank (ex : `"title" : ""` ) to not show the title.
+* `"active" : false` | Set this to `true` to enable the plugin.
+* `"file" : "example.wav"`| This is the audio file to play. Place it in your loader folder or create a new folder and set it here.
+* `"volume" : 0.1` | This is the volume of the player. You can't use the player to change volume when the screen is shown in GMod, so the volume is its the lowest value. You can set it between 0.1 and 1.
+* `"title" : "Example Song"` | This is the song title you want to show to your players. Leave it to blank (ex : `"title" : ""` ) to not show the title.
 
-Exemple : 
+Example : 
 ``` json
 "music" : {
       "active" : true,
       "file" : "nyancat.wav",
       "volume" : 0.5,
-      "title" : "Nyan nyan nyan nyan nyan nyan nyan nyan nyan nyan !!!"
+      "title" : "Nyan nyan nyan nyan nyan nyan nyan nyan nyan nyan!!!"
     }
 ```
 
 ***
-## More ?
+## More?
 If new plugins are added to the loader, this page will be modified. 
 Thank you again for downloading this loader :D
