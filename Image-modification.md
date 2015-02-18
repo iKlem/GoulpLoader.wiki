@@ -5,7 +5,7 @@ Since the 1.0.8, images are now in SVG format.
 This page is here to help you to modify them.  
 All svg are in the "img" folder
 ***
-##DL.SVG / GEAR.SVG / GMOD.SVG
+##DL.SVG / GEAR.SVG
 
 ###Default file content for DL.SVG
 ```
