@@ -3,13 +3,13 @@
 ***
 Since the 1.0.8, images are now in SVG format.  
 This page is here to help you to modify them.  
-All svg are in the "img" folder
+All SVGs are in the "img" folder
 ***
 ##DL.SVG / GEAR.SVG
 
 ###Default file content for DL.SVG
 ```
-<!-- DL SVG - Modified & cleanup by iKlem -Downloaded on http://www.flaticon.com/free-icon/download-button_60721 -->
+<!-- DL SVG - Modified and cleaned up by iKlem; downloaded from http://www.flaticon.com/free-icon/download-button_60721 -->
 <svg
   xmlns="http://www.w3.org/2000/svg"
   viewBox="0 0 24 24"
@@ -24,11 +24,11 @@ All svg are in the "img" folder
 </svg>
 ```
 
-The only line to modify are on the "path" element (it will be like that on all SVG) :
+The only lines to modify are on the "path" element (it will be like this on all SVGs):
 
 ### Parameters
 * `fill="#045FB4"` - Color to use to fill the image (use hexadecimal colors or plain text)
-* `stroke="none"` - Color to use to add a stroke on the image | set to `none` for invisible stroke
+* `stroke="none"` - Color to use to add a stroke (outline) on the image. Set to `none` for invisible stroke
 * `stroke-width="1"` - Size of the stroke
 
 ***
