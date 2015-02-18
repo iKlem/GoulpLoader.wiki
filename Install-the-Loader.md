@@ -5,7 +5,7 @@ This page will show you how to install the loader.
 
 ***
 ## The "config.json" file
-First of all, go upload the files in a web server. After that, go into "config.json" to start configuring your loader, it will be like that :
+First of all, go upload the files in a web server. After that, edit "config.json" to start configuring your loader. It will look somewhat like this:
 
 ### Default config.json
 ``` json
@@ -22,8 +22,8 @@ First of all, go upload the files in a web server. After that, go into "config.j
 }
 ```
 
-In this file, you can modify only the value in the rights.  
-So if you have a "Hello World" Gmod serveur, your first change in the file will be :
+In this file, you can only edit the values after the : character.  
+So if you have a "Hello World" GMod server, your first change in the file would be:
 ``` json
 {
     "server": {
@@ -34,19 +34,19 @@ So if you have a "Hello World" Gmod serveur, your first change in the file will 
 } 
 ```
 
-You can add some rules in this file. For each rule you want to add, you have to add the `"line" : "SOMETHING"` each time. It will be something like that :
+You can add some rules (maximum of 8 lines) in this file. For each rule you want to add, you have to add the `"line" : "SOMETHING"`. It will look something like this:
 ``` json
 {
     "rules" : [
-        { "line" : "First Rule: The Doctor always lie" },
-        { "line" : "Don't talk like that, be cool" },
+        { "line" : "First Rule: The Doctor always lies." },
+        { "line" : "Don't talk like that, be cool!" },
         { "line" : "Gafra Gafra Gafra Gafra Gafra ..."},
         ... ...
     ]
 }
 ```
 
-Your file will be like that :
+Example:
 ``` json
 {
     "server": {
@@ -54,31 +54,31 @@ Your file will be like that :
         "banner": "img/BANNER.SOMETHING"
     },
     "rules" : [
-        { "line" : "First Rule: The Doctor always lie" },
-        { "line" : "Don't talk like that, be cool" },
+        { "line" : "First Rule: The Doctor always lies." },
+        { "line" : "Don't talk like that, be cool!" },
         { "line" : "Gafra Gafra Gafra Gafra Gafra ..."}
     ]
 } 
 ```
 
-And you haved configured your new Loader for your Gmod server :D
+And you have now configured your new Loader for your GMod server :D
 
 ***
 ## The "user.css" file
 
-This file contains all colors and tweaks to be modified by you. It contains informations to know what elements you will modified. I don't think i'll explain this one.
+This file contains all colors and css tweaks to be modified by you. It contains comments on what you may modify. I won't explain this one here.
 
 ***
 ## Your "server.cfg"
-To link the loader to your server you ned to modify the "server.cfg" file in your Gmod server.  
-To do this, you add this line anywhere : `sv_loadingurl "http://yourwebserver.something/if_you_have_put_a_folder"`.  
-For exemple, for my "Hello World" server, it will be like that `sv_loadingurl "http://helloworld.domain/loader"`
-> This link is here for exemple. It's not a reel link.  
-And reboot, or start your server and Tadaa !
+To link the loader to your server you need to modify the "server.cfg" file in your GMod server.  
+To do this, you add this line anywhere in that file: `http://yourwebserver.something/folder_if_you_have_one"`.  
+For example, for my "Hello World" server, it will be like this: `sv_loadingurl "http://helloworld.com/loader"`
+> This link is here for an example. It's not a real link.  
+Then restart your server and Tadaa!
 
 ***
-I want to apologise for my english, and thank you again for downloading the loader.  
-Don't hesitate to Star this project, or donate, or send me your server address to see what have you done with the loader ;)  
+I want to apologize for my English, and thank you again for downloading the loader.  
+Don't hesitate to Star this project, or donate, or send me your server address to show me what you have done with the loader ;)  
 
 ***
-Next Page : [Configure the plugins](https://github.com/Multigaming-community/GoulpLoader/wiki/Configure-the-plugins)
+Next Page : [Configuring the plugins](https://github.com/Multigaming-community/GoulpLoader/wiki/Configure-the-plugins)
