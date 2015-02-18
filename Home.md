@@ -7,4 +7,4 @@
 ---
 
 ## Request to add a gamemode for the loader
-To add your gamemode or if a gamemode isn't in the loader, you can fill [this form](http://goo.gl/forms/vcsAjPA7xx)
+To add your gamemode or if a gamemode isn't in the loader, you can fill [this form](http://goo.gl/forms/lEqDiWs3QW)
