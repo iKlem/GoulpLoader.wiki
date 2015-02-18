@@ -55,16 +55,16 @@ This plugin will play your music when your loader is showed.
 ``` json
 "music" : {
   "active" : false,
-  "file" : "song.wav",
+  "file" : "songByDefault.wav",
   "volume" : 0.1,
-  "title" : "♫ Tommi Salomaa - Rock Runners Soundtrack - Main Theme ♫"
+  "title" : "A song by default with no voice"
 }
 ```
 ### Options
 * `"active" : false` | Set it to `true` to activate it
-* `"file" : "song.wav"`| This is the audio file to play. Place it in you loader folder, or add a new folder and call it here
+* `"file" : "songByDefault.wav"`| This is the audio file to play. Place it in you loader folder, or add a new folder and call it here
 * `"volume" : 0.1` | This is the volume of the player. You can't use the player when the screen is up on Gmod. So the  volume is at the lowest value. You can change it between 0.1 and 1.
-* `"title" : "♫ Tommi Salomaa - Rock Runners Soundtrack - Main Theme ♫"` | This is the title you want to show to yours players. Leave it to blank (ex : `"title" : ""` ) to not show the title.
+* `"title" : "A song by default with no voice"` | This is the title you want to show to yours players. Leave it to blank (ex : `"title" : ""` ) to not show the title.
 
 Exemple : 
 ``` json
